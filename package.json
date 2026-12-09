@@ -4,12 +4,12 @@
   "private": true,
   "homepage": "https://sethrylan.org/slo-burn",
   "dependencies": {
-    "@vitejs/plugin-react": "^6.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "globals": "^17.15.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.7",
-    "recharts": "^3.11.1",
+    "recharts": "^3.11.3",
     "vite": "^8.4.1",
     "vite-tsconfig-paths": "^6.1.1",
     "web-vitals": "^6.2.3"
